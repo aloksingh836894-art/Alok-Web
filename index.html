@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alok Web Agency | Creative Digital Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Floating WhatsApp Button --><a href="https://wa.me/918368949810?text=Hello%20I%20need%20a%20website%20for%20my%20business" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Chat with us</span>
+    </a>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Alok Web<span class="gradient-text">Agency</span>.</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#onboarding">Start Project</a></li>
+                    <li><a href="#contact" class="btn-primary">Contact Us</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <span class="badge">New Startup Agency</span>
+                <h1 class="animate-text">We Create <br><span class="gradient-text">Colorful Digital</span><br>
+                    Experiences.</h1>
+                <p>Welcome to Alok Web Agency. We turn your ideas into stunning, vibrant, and high-converting websites.
+                </p>
+                <div class="hero-btns">
+                    <a href="#onboarding" class="btn-primary">Launch Project</a><a href="https://wa.me/918368949810?text=Hello%20I%20need%20a%20website%20for%20my%20business" class="btn-secondary" target="_blank"><i
+                            class="fa-brands fa-whatsapp"></i> WhatsApp Me</a>
+                </div>
+            </div>
+            <div class="hero-shape"></div>
+            <div class="hero-shape shape-2"></div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-paintbrush"></i>
+                        <h3>Creative Design</h3>
+                        <p>Unique and colorful designs that stand out from the crowd.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Modern Development</h3>
+                        <p>Clean code using the latest technologies for fast performance.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-rocket"></i>
+                        <h3>Business Growth</h3>
+                        <p>Strategies designed to help your new business grow online.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        </section>
+
+        <section id="onboarding" class="onboarding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Project Planner</span>
+                    <h2>Onboarding <span class="gradient-text">Form</span></h2>
+                    <p>Tell us about your dream website so we can give you the best solution.</p>
+                </div>
+                <div class="form-container">
+                    <form id="project-form" class="multi-step-form">
+                        <div class="form-step active">
+                            <h3>1. Website Type</h3>
+                            <div class="options-grid">
+                                <label class="option-card">
+                                    <input type="radio" name="site_type" value="business" required>
+                                    <div class="card-content">
+                                        <i class="fa-solid fa-briefcase"></i>
+                                        <span>Business</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="site_type" value="ecommerce">
+                                    <div class="card-content">
+                                        <i class="fa-solid fa-cart-shopping"></i>
+                                        <span>E-commerce</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="site_type" value="portfolio">
+                                    <div class="card-content">
+                                        <i class="fa-solid fa-user-tie"></i>
+                                        <span>Portfolio</span>
+                                    </div>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="site_type" value="other">
+                                    <div class="card-content">
+                                        <i class="fa-solid fa-ellipsis"></i>
+                                        <span>Other</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <h3>2. Project Details</h3>
+                            <div class="form-group">
+                                <label>What is your business name?</label>
+                                <input type="text" name="business_name" placeholder="Enter business name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Do you have a domain or hosting?</label>
+                                <select name="hosting">
+                                    <option value="none">I need both</option>
+                                    <option value="domain_only">I have a domain</option>
+                                    <option value="hosting_only">I have hosting</option>
+                                    <option value="both">I have both</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Estimated Budget</label>
+                                <input type="text" name="budget" placeholder="e.g. ₹10,000 - ₹50,000">
+                            </div>
+                        </div>
+
+                        <div class="form-step">
+                            <h3>3. Contact Information</h3>
+                            <div class="form-group">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea name="message" placeholder="Describe any extra features you want..."
+                                    rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary btn-submit">Submit Requirements</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <div class="img-box">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>About <span class="gradient-text">Alok Web Agency</span></h2>
+                    <p>We are a newly established web agency passionate about bringing color and life to the internet.
+                        Founded with the vision to help businesses succeed in the digital world, we specialize in
+                        creating custom websites that not only look good but perform exceptionally well.</p>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Customer-Centric Approach</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Innovative Solutions</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Dedicated Support</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Let's Work <span class="gradient-text">Together</span></h2>
+                    <p>Ready to start your project? Reach out to us today!</p>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Call/WhatsApp</h3>
+                                <p><a href="https://wa.me/91836949810" target="_blank"
+                                        style="color: inherit; text-decoration: none;">+91 836949810</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Email Us</h3>
+                                <p><a href="mailto:aloksingh836894@gmail.com"
+                                        style="color: inherit; text-decoration: none;">aloksingh836894@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="info-text">
+                                <h3>Location</h3>
+                                <p>India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-action">
+                        <h3>Quick Response</h3>
+                        <p>The fastest way to reach us is through WhatsApp. Click below to start a conversation directly
+                            with our team.</p>
+<a href="https://wa.me/918368949810?text=Hello%20I%20need%20a%20website%20for%20my%20business" class="btn-primary whatsapp-btn" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i> Message on WhatsApp
+                        </a>
+                        <div class="availability">
+                            <span class="pulse"></span>
+                            <span>Available Now</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Alok Web Agency</h2>
+                <p>Building the future, one pixel at a time.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alok Web Agency. All content reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
